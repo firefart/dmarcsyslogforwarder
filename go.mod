@@ -30,7 +30,7 @@ require (
 	github.com/muesli/termenv v0.16.0 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/xo/terminfo v1.3.1 // indirect
-	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/crypto v0.62.0 // indirect
 	golang.org/x/exp v0.0.0-20261214193729-c46b427933ef // indirect
 	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
